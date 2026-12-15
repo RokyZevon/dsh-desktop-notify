@@ -4,7 +4,7 @@ Sends one system notification when a turn finishes, or when a question or approv
 
 ## Requirements
 
-- DeepSeek Harness Desktop `0.2.3-alpha.2` or a later `0.2.x`
+- DeepSeek Harness Desktop `0.3.0-rc.2` or a later `0.3.x`
 - Notification permission for DeepSeek Harness in your system settings
 
 ## Install

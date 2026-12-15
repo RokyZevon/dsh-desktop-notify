@@ -1,6 +1,6 @@
 {
   "name": "@rokyzevon/dsh-desktop-notify",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Sends one system notification when a turn finishes or DSH needs your input while the window is not in the foreground",
   "license": "MIT",
@@ -23,7 +23,7 @@
     "icon.svg"
   ],
   "engines": {
-    "dsh": "^0.2.3-alpha.2"
+    "dsh": "^0.3.0-rc.2"
   },
   "dsh": {
     "bundle": {
